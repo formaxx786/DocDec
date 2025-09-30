@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+.active hr{
+    @apply block
+}
+
+::-webkit-scrollbar{
+    @apply hidden;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;  /* Chrome, Safari and Opera */
+}
+
+
+
+#ram {
+  position: relative;
+  overflow: hidden;
+}
+
+#ram .absolute {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}
+
+/* For medium screens and up, reset the positioning */
+@media (min-width: 768px) {
+  #ram .md\\:relative {
+    position: relative;
+  }
+  
+  #ram .md\\:bottom-auto {
+    bottom: auto;
+  }
+  
+  #ram .md\\:right-auto {
+    right: auto;
+  }
+}
